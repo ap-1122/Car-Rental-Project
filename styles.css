@@ -1,0 +1,523 @@
+ /* =================================== */
+/* 1. Global Styles & Reset       */
+/* =================================== */
+/*
+  Color Palette (From your image):
+  - Primary Accent (Aqua): #6BBAA7
+  - Headings & Footer (Lavender): #6C648B
+  - High-Impact Accent (Sunshine): #FBA100
+  - Muted Tones (Dusty Rose): #B6A19E
+  - Text: #333333 (Dark Grey for readability)
+  - Background: #FFFFFF (Clean White)
+*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    background-color: #FFFFFF;
+    color: #333333;
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 700;
+    color: #6C648B;
+    margin-bottom: 0.75rem;
+}
+
+a {
+    text-decoration: none;
+    color: #6BBAA7;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #6C648B;
+}
+
+ul {
+    list-style: none;
+}
+
+.container {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* =================================== */
+/* 2. Header & Footer (Consistent) */
+/* =================================== */
+
+#main-header {
+    background-color: #FFFFFF;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-text {
+    font-size: 1.8rem;
+    color: #6BBAA7;
+    font-weight: 800;
+}
+
+.nav-menu {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-link {
+    color: #333333;
+    font-weight: 600;
+    padding-bottom: 5px;
+    border-bottom: 2px solid transparent;
+}
+
+.nav-link:hover, .nav-link.active {
+    color: #6BBAA7;
+    border-bottom-color: #6BBAA7;
+}
+
+.header-actions {
+    display: flex;
+    gap: 15px;
+}
+
+#main-footer {
+    background-color: #6C648B;
+    color: #EAEAEA;
+    padding: 60px 0 20px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.footer-heading {
+    color: #FFFFFF;
+}
+
+.footer-links a, .social-media-links a {
+    color: #EAEAEA;
+}
+
+.footer-links a:hover, .social-media-links a:hover {
+    color: #FBA100;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid #837BA3;
+}
+
+/* =================================== */
+/* 3. Reusable Components (Buttons) */
+/* =================================== */
+
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: center;
+    border: none;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-primary {
+    background-color: #6BBAA7;
+    color: #FFFFFF;
+}
+
+.btn-primary:hover {
+    background-color: #5A9E8E;
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    background-color: #6C648B;
+    color: #FFFFFF;
+}
+
+.btn-secondary:hover {
+    background-color: #564F71;
+    transform: translateY(-2px);
+}
+
+.btn.btn-block {
+    width: 100%;
+}
+
+/* =================================== */
+/* 4. Homepage Sections             */
+/* =================================== */
+
+#hero {
+    background: linear-gradient(rgba(108, 100, 139, 0.7), rgba(108, 100, 139, 0.7)), url('https://via.placeholder.com/1500x800.png?text=Pratap+Rides+Hero+Image') no-repeat center center/cover;
+    color: #FFFFFF;
+    padding: 120px 0;
+    text-align: center;
+}
+
+.car-card {
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.07);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.car-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.car-details { padding: 20px; }
+.car-type { color: #B6A19E; margin-bottom: 15px; font-weight: 500; }
+.price-amount { font-size: 1.75rem; font-weight: 700; color: #FBA100; }
+
+.how-it-works-section {
+    padding: 80px 0;
+    background-color: #F8F8F8;
+}
+
+/* =================================== */
+/* 5. FORM PAGES (LOGIN/SIGNUP)     */
+/* =================================== */
+
+.form-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 80px 0;
+    background-color: #f9f9f9;
+}
+
+.form-container {
+    background-color: #FFFFFF;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 450px;
+    text-align: center;
+}
+
+.form-title {
+    margin-bottom: 30px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #555;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.form-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    font-size: 0.9rem;
+}
+
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.form-footer {
+    margin-top: 25px;
+    color: #777;
+}
+
+/* =================================== */
+/* 6. CARS LISTING PAGE             */
+/* =================================== */
+
+.page-title-section {
+    text-align: center;
+    padding: 40px 0;
+    background-color: #f8f8f8;
+}
+
+#car-listing-area {
+    display: flex;
+    gap: 30px;
+    padding: 60px 20px;
+}
+
+#filters-sidebar {
+    flex-basis: 280px; /* Sidebar width */
+    flex-shrink: 0;
+}
+
+#filters-sidebar h3 {
+    margin-bottom: 20px;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+}
+
+.filter-group {
+    margin-bottom: 25px;
+}
+
+.filter-group label {
+    font-weight: 600;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.filter-group select, .filter-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.radio-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 5px;
+}
+
+#price-value {
+    display: block;
+    text-align: center;
+    margin-top: 10px;
+    font-weight: 600;
+    color: #6C648B;
+}
+
+#car-listings {
+    flex-grow: 1;
+}
+
+.car-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.car-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.car-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+
+/* =================================== */
+/* 7. CONTACT PAGE                  */
+/* =================================== */
+
+#contact-details-section .contact-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr; /* 2/3 for form, 1/3 for info */
+    gap: 40px;
+    padding: 60px 0;
+}
+
+.contact-form-wrapper h3, .contact-info-wrapper h3 {
+    margin-bottom: 20px;
+}
+
+.contact-form-wrapper textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-family: inherit;
+}
+
+.contact-info-list {
+    list-style: none;
+    padding: 0;
+}
+
+.contact-info-list li {
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.contact-info-list li strong {
+    color: #6C648B;
+}
+
+#map-container {
+    margin-top: 20px;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid #ddd;
+}
+
+
+/* =================================== */
+/* 8. Responsive Design             */
+/* =================================== */
+
+@media (max-width: 992px) {
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    #car-listing-area {
+        flex-direction: column;
+    }
+    #contact-details-section .contact-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .hamburger-menu { display: block; }
+    .nav-menu, .header-actions { display: none; }
+    .footer-grid { grid-template-columns: 1fr; }
+}
+
+
+/* =================================== */
+/* 9. ABOUT US PAGE STYLES          */
+/* =================================== */
+
+.about-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+    padding: 80px 0;
+}
+
+/* Story section mein image right side mein */
+#our-story .about-content {
+    order: 1; /* Text pehle */
+}
+#our-story .about-image {
+    order: 2; /* Image baad mein */
+}
+
+/* Service area section mein image left side mein */
+#service-area .about-content {
+    order: 2; /* Text baad mein */
+}
+#service-area .about-image {
+    order: 1; /* Image pehle */
+}
+
+.about-content h3 {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+}
+
+.about-content p {
+    margin-bottom: 15px;
+    line-height: 1.7;
+    color: #555;
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.about-section-alt {
+    padding: 80px 0;
+    background-color: #f8f8f8;
+}
+
+.why-choose-us-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.feature-card {
+    background-color: #FFFFFF;
+    padding: 30px;
+    border-radius: 8px;
+    border-left: 5px solid #6BBAA7; /* Aqua color accent */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.feature-card h4 {
+    color: #6C648B; /* Lavender color */
+    margin-bottom: 10px;
+}
+
+.city-list {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* 2 columns */
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.city-list li {
+    background-color: #f1f1f1;
+    padding: 10px 15px;
+    border-radius: 5px;
+    color: #333;
+    text-align: center;
+}
+
+/* Responsive adjustments for about page */
+@media (max-width: 768px) {
+    .about-section {
+        grid-template-columns: 1fr; /* Stack on mobile */
+    }
+    
+    /* Mobile par order reset karein */
+    #our-story .about-content,
+    #our-story .about-image,
+    #service-area .about-content,
+    #service-area .about-image {
+        order: 0;
+    }
+
+    .why-choose-us-grid {
+        grid-template-columns: 1fr;
+    }
+}

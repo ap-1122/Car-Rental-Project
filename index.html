@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pratap Rides - Your Journey, Our Passion | prataprides.com</title>
+    <meta name="description" content="Rent the best cars at unbeatable prices in your city. Wide range of SUVs, Sedans, and Hatchbacks available at Pratap Rides.">
+    <meta name="keywords" content="car rental, rent a car, pratap rides, online car booking">
+    
+    <link rel="stylesheet" href="./styles.css">
+    
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+</head>
+<body>
+
+    <header id="main-header" class="header-container">
+        <div class="container">
+            <nav id="navbar" class="navbar">
+                <div class="logo-container">
+                    <a href="index.html" class="logo-link">
+                        <h1 class="logo-text">Pratap Rides</h1>
+                    </a>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="index.html" class="nav-link active">Home</a></li>
+                    <li class="nav-item"><a href="cars.html" class="nav-link">Cars</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="header-actions">
+                    <a href="login.html" class="btn btn-secondary" id="login-btn">Login</a>
+                    <a href="signup.html" class="btn btn-primary" id="signup-btn">Sign Up</a>
+                </div>
+                <div class="hamburger-menu" id="hamburger-menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+
+        <section id="hero" class="hero-section">
+            <div class="container">
+                <div class="hero-content">
+                    <h2 class="hero-title">Find Your Perfect Ride</h2>
+                    <p class="hero-subtitle">Rent a car for your next adventure. Easy, affordable, and reliable.</p>
+                    
+                    <form id="booking-form" class="booking-form">
+                        <div class="form-group">
+                            <label for="pickup-location">Pick-up Location</label>
+                            <input type="text" id="pickup-location" name="pickup_location" placeholder="Enter City or Airport" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="pickup-date">Pick-up Date</label>
+                            <input type="date" id="pickup-date" name="pickup_date" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="dropoff-date">Drop-off Date</label>
+                            <input type="date" id="dropoff-date" name="dropoff_date" required>
+                        </div>
+                        <div class="form-group">
+                            <button type="submit" class="btn btn-primary btn-search" >Search Cars</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section id="featured-cars" class="featured-cars-section">
+            <div class="container">
+                <div class="section-header">
+                    <h3 class="section-title">Our Featured Cars</h3>
+                    <p class="section-subtitle">A selection of our most popular vehicles</p>
+                </div>
+                <div class="car-grid">
+                    <div class="car-card" data-car-id="1">
+                        <img src="./images/Mahindra_Thar_Roxx_01_1723863061883_1723888572288.avif" alt="Mahindra Thar" class="car-image">
+                        <div class="car-details">
+                            <h4 class="car-name">Mahindra Thar</h4>
+                            <p class="car-type">SUV | Manual | 4 Seats</p>
+                            <div class="car-price">
+                                <span class="price-amount">₹3500</span>
+                                <span class="price-duration">/ day</span>
+                            </div>
+                            <a href="cars.html?id=1" class="btn btn-primary btn-block">Book Now</a>
+                        </div>
+                    </div>
+                    <div class="car-card" data-car-id="2">
+                        <img src="./images/front-left-side-47.avif" alt="Honda City" class="car-image">
+                        <div class="car-details">
+                            <h4 class="car-name">Honda City</h4>
+                            <p class="car-type">Sedan | Automatic | 5 Seats</p>
+                            <div class="car-price">
+                                <span class="price-amount">₹2800</span>
+                                <span class="price-duration">/ day</span>
+                            </div>
+                            <a href="cars.html?id=2" class="btn btn-primary btn-block">Book Now</a>
+                        </div>
+                    </div>
+                    <div class="car-card" data-car-id="3">
+                        <img src="./images/new-all-new-swift-front.jpg" alt="Maruti Swift" class="car-image">
+                        <div class="car-details">
+                            <h4 class="car-name">Maruti Swift</h4>
+                            <p class="car-type">Hatchback | Manual | 5 Seats</p>
+                            <div class="car-price">
+                                <span class="price-amount">₹2000</span>
+                                <span class="price-duration">/ day</span>
+                            </div>
+                            <a href="cars.html?id=3" class="btn btn-primary btn-block">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="section-footer">
+                    <a href="cars.html" class="btn btn-secondary">View All Cars</a>
+                </div>
+            </div>
+        </section>
+        
+        <section id="how-it-works" class="how-it-works-section">
+            <div class="container">
+                <div class="section-header">
+                    <h3 class="section-title">How It Works</h3>
+                    <p class="section-subtitle">Get your car in just 3 simple steps.</p>
+                </div>
+                <div class="steps-container">
+                    <div class="step">
+                        <div class="step-icon">1</div>
+                        <h4 class="step-title">Choose A Car</h4>
+                        <p class="step-description">Browse our collection and find the car that fits your needs.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-icon">2</div>
+                        <h4 class="step-title">Book It</h4>
+                        <p class="step-description">Select your dates, provide your details, and book online instantly.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-icon">3</div>
+                        <h4 class="step-title">Drive Away</h4>
+                        <p class="step-description">Pick up your sanitized car from the designated location and enjoy your trip.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonials" class="testimonials-section">
+            <div class="container">
+                <div class="section-header">
+                    <h3 class="section-title">What Our Customers Say</h3>
+                    <p class="section-subtitle">Real stories from our satisfied renters.</p>
+                </div>
+                <div class="testimonial-slider">
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">"The booking process was incredibly smooth and the car was in perfect condition. Pratap Rides made our family vacation a huge success. Highly recommended!"</p>
+                        <div class="testimonial-author">
+                            <img src="./images/man-character-face-avatar-glasses-260nw-562077406.webp" alt="Rohan Sharma" class="author-image" height="50" width="50">
+                            <cite class="author-name">- Rohan Sharma</cite>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">"Affordable prices and excellent customer service. The staff was very helpful. I'll definitely be using Pratap Rides for my future business trips."</p>
+                        <div class="testimonial-author">
+                            <img src="./images/womenavatar.jpg" alt="Priya Singh" class="author-image" height="50" width="50">
+                            <cite class="author-name">- Priya Singh</cite>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer id="main-footer" class="footer-section">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h5 class="footer-heading">Pratap Rides</h5>
+                    <p class="footer-about-text">Your trusted partner for car rentals. We provide a wide range of cars to make your journeys comfortable, safe, and memorable.</p>
+                </div>
+                <div class="footer-column">
+                    <h5 class="footer-heading">Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="cars.html">Our Cars</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h5 class="footer-heading">Contact Us</h5>
+                    <ul class="footer-contact-info">
+                        <li>Email: support@prataprides.com</li>
+                        <li>Phone: +91 12345 67890</li>
+                        <li>Address: 123, MG Road, Bhopal, India</li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h5 class="footer-heading">Follow Us</h5>
+                    <div class="social-media-links">
+                        <a href="#" class="social-link" id="facebook-link">Facebook</a>
+                        <a href="#" class="social-link" id="twitter-link">Twitter</a>
+                        <a href="#" class="social-link" id="instagram-link">Instagram</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Pratap Rides. All Rights Reserved. | prataprides.com</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

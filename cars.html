@@ -1,0 +1,270 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Fleet - All Cars | Pratap Rides</title>
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+</head>
+<body>
+
+    <header id="main-header" class="header-container">
+        <div class="container">
+            <nav id="navbar" class="navbar">
+                <div class="logo-container">
+                    <a href="index.html" class="logo-link">
+                        <h1 class="logo-text">Pratap Rides</h1>
+                    </a>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="cars.html" class="nav-link active">Cars</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="header-actions">
+                    <a href="login.html" class="btn btn-secondary" id="login-btn">Login</a>
+                    <a href="signup.html" class="btn btn-primary" id="signup-btn">Sign Up</a>
+                </div>
+                <div class="hamburger-menu" id="hamburger-menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section class="page-title-section">
+            <div class="container">
+                <h2>Find Your Perfect Drive</h2>
+                <p>Browse our extensive collection of vehicles</p>
+            </div>
+        </section>
+
+        <section id="car-listing-area" class="container">
+            <aside id="filters-sidebar">
+                <h3>Filter Cars</h3>
+                <form id="car-filters-form">
+                    <div class="filter-group">
+                        <label for="car-type">Car Type</label>
+                        <select id="car-type" name="car_type">
+                            <option value="all">All Types</option>
+                            <option value="suv">SUV</option>
+                            <option value="sedan">Sedan</option>
+                            <option value="hatchback">Hatchback</option>
+                            <option value="luxury">Luxury</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="price-range">Price Range (/day)</label>
+                        <input type="range" id="price-range" name="price_range" min="1000" max="10000" step="500" value="5000">
+                        <span id="price-value">₹5000</span>
+                    </div>
+                    <div class="filter-group">
+                        <label>Transmission</label>
+                        <div class="radio-group">
+                            <input type="radio" id="transmission-any" name="transmission" value="any" checked>
+                            <label for="transmission-any">Any</label>
+                        </div>
+                        <div class="radio-group">
+                            <input type="radio" id="transmission-manual" name="transmission" value="manual">
+                            <label for="transmission-manual">Manual</label>
+                        </div>
+                        <div class="radio-group">
+                            <input type="radio" id="transmission-auto" name="transmission" value="auto">
+                            <label for="transmission-auto">Automatic</label>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Apply Filters</button>
+                </form>
+            </aside>
+
+            <div id="car-listings" class="car-grid">
+                <div class="car-card" data-car-id="1">
+                    <img src="./images/new-all-new-swift-front.jpg" alt="Maruti Swift" class="car-image">
+                    <div class="car-details">
+                        <h4 class="car-name">Maruti Swift</h4>
+                        <p class="car-type">Hatchback | Manual | 5 Seats</p>
+                        <div class="car-price"><span class="price-amount">₹1800</span><span class="price-duration">/ day</span></div>
+                        <a href="book.html?car=Maruti%20Swift" class="btn btn-primary btn-block">Book Now</a>
+                    </div>
+                </div>
+                <div class="car-card" data-car-id="2">
+                    <img src="./images/Hyundai_i20_(BC3)_IMG_4165.jpg" alt="Hyundai i20" class="car-image">
+                    <div class="car-details">
+                        <h4 class="car-name">Hyundai i20</h4>
+                        <p class="car-type">Hatchback | Manual | 5 Seats</p>
+                        <div class="car-price"><span class="price-amount">₹2000</span><span class="price-duration">/ day</span></div>
+                        <a href="book.html?car=Hyundai%20i20" class="btn btn-primary btn-block">Book Now</a>
+                    </div>
+                </div>
+                <div class="car-card" data-car-id="3">
+                    <img src="./images/baleno.webp" alt="Maruti Baleno" class="car-image">
+                    <div class="car-details">
+                        <h4 class="car-name">Maruti Baleno</h4>
+                        <p class="car-type">Hatchback | Automatic | 5 Seats</p>
+                        <div class="car-price"><span class="price-amount">₹2200</span><span class="price-duration">/ day</span></div>
+                        <a href="book.html?car=Maruti%20Baleno" class="btn btn-primary btn-block">Book Now</a>
+                    </div>
+                </div>
+                <div class="car-card" data-car-id="4">
+                    <img src="./images/amaze-exterior-right-front-three-quarter-4.webp" alt="Honda Amaze" class="car-image">
+                    <div class="car-details">
+                        <h4 class="car-name">Honda Amaze</h4>
+                        <p class="car-type">Sedan | Manual | 5 Seats</p>
+                        <div class="car-price"><span class="price-amount">₹2500</span><span class="price-duration">/ day</span></div>
+                        <a href="book.html?car=Honda%20Amaze" class="btn btn-primary btn-block">Book Now</a>
+                    </div>
+                </div>
+                <div class="car-card" data-car-id="5">
+                    <img src="./images/maruti-suzuki-dzire-500x261.jpg" alt="Maruti Dzire" class="car-image">
+                    <div class="car-details">
+                        <h4 class="car-name">Maruti Dzire</h4>
+                        <p class="car-type">Sedan | Automatic | 5 Seats</p>
+                        <div class="car-price"><span class="price-amount">₹2600</span><span class="price-duration">/ day</span></div>
+                        <a href="book.html?car=Maruti%20Dzire" class="btn btn-primary btn-block">Book Now</a>
+                    </div>
+                </div>
+                <div class="car-card" data-car-id="6">
+                    <img src="./images/front-left-side-47.avif" alt="Honda City" class="car-image">
+                    <div class="car-details">
+                        <h4 class="car-name">Honda City</h4>
+                        <p class="car-type">Sedan | Automatic | 5 Seats</p>
+                        <div class="car-price"><span class="price-amount">₹2800</span><span class="price-duration">/ day</span></div>
+                        <a href="book.html?car=Honda%20City" class="btn btn-primary btn-block">Book Now</a>
+                    </div>
+                </div>
+                <div class="car-card" data-car-id="7">
+                    <img src="./images/hyundai-verna-8-1742820075.avif" alt="Hyundai Verna" class="car-image">
+                    <div class="car-details">
+                        <h4 class="car-name">Hyundai Verna</h4>
+                        <p class="car-type">Sedan | Automatic | 5 Seats</p>
+                        <div class="car-price"><span class="price-amount">₹3000</span><span class="price-duration">/ day</span></div>
+                        <a href="book.html?car=Hyundai%20Verna" class="btn btn-primary btn-block">Book Now</a>
+                    </div>
+                </div>
+                <div class="car-card" data-car-id="8">
+                    <img src="./images/Mahindra_Thar_Photoshoot_At_Perupalem_Beach_(West_Godavari_District,AP,India_)_Djdavid.jpg.webp" alt="Mahindra Thar" class="car-image">
+                    <div class="car-details">
+                        <h4 class="car-name">Mahindra Thar</h4>
+                        <p class="car-type">SUV | Manual | 4 Seats</p>
+                        <div class="car-price"><span class="price-amount">₹3500</span><span class="price-duration">/ day</span></div>
+                        <a href="book.html?car=Mahindra%20Thar" class="btn btn-primary btn-block">Book Now</a>
+                    </div>
+                </div>
+                <div class="car-card" data-car-id="9">
+                    <img src="./images/creta.png" alt="Hyundai Creta" class="car-image">
+                    <div class="car-details">
+                        <h4 class="car-name">Hyundai Creta</h4>
+                        <p class="car-type">SUV | Automatic | 5 Seats</p>
+                        <div class="car-price"><span class="price-amount">₹3800</span><span class="price-duration">/ day</span></div>
+                        <a href="book.html?car=Hyundai%20Creta" class="btn btn-primary btn-block">Book Now</a>
+                    </div>
+                </div>
+                <div class="car-card" data-car-id="10">
+                    <img src="./images/Kia_Seltos_SP2_PE_Snow_White_Pearl_(6)_(cropped).jpg" alt="Kia Seltos" class="car-image">
+                    <div class="car-details">
+                        <h4 class="car-name">Kia Seltos</h4>
+                        <p class="car-type">SUV | Automatic | 5 Seats</p>
+                        <div class="car-price"><span class="price-amount">₹4000</span><span class="price-duration">/ day</span></div>
+                        <a href="book.html?car=Kia%20Seltos" class="btn btn-primary btn-block">Book Now</a>
+                    </div>
+                </div>
+                
+                <div class="car-card" data-car-id="12">
+                    <img src="./images/XUV700_showroom_shot.avif" alt="Mahindra XUV700" class="car-image">
+                    <div class="car-details">
+                        <h4 class="car-name">Mahindra XUV700</h4>
+                        <p class="car-type">SUV | Automatic | 7 Seats</p>
+                        <div class="car-price"><span class="price-amount">₹5000</span><span class="price-duration">/ day</span></div>
+                        <a href="book.html?car=Mahindra%20XUV700" class="btn btn-primary btn-block">Book Now</a>
+                    </div>
+                </div>
+                <div class="car-card" data-car-id="13">
+                    <img src="./images/scorpio n.avif" alt="Mahindra Scorpio-N" class="car-image">
+                    <div class="car-details">
+                        <h4 class="car-name">Mahindra Scorpio-N</h4>
+                        <p class="car-type">SUV | Automatic | 7 Seats</p>
+                        <div class="car-price"><span class="price-amount">₹5500</span><span class="price-duration">/ day</span></div>
+                        <a href="book.html?car=Mahindra%20Scorpio-N" class="btn btn-primary btn-block">Book Now</a>
+                    </div>
+                </div>
+                <div class="car-card" data-car-id="14">
+                    <img src="./images/TOYOTA-FORTUNER-1.jpg.webp" alt="Toyota Fortuner" class="car-image">
+                    <div class="car-details">
+                        <h4 class="car-name">Toyota Fortuner</h4>
+                        <p class="car-type">SUV | Automatic | 7 Seats</p>
+                        <div class="car-price"><span class="price-amount">₹6000</span><span class="price-duration">/ day</span></div>
+                        <a href="book.html?car=Toyota%20Fortuner" class="btn btn-primary btn-block">Book Now</a>
+                    </div>
+                </div>
+                <div class="car-card" data-car-id="15">
+                    <img src="./images/innova crysta.avif" alt="Toyota Innova Crysta" class="car-image">
+                    <div class="car-details">
+                        <h4 class="car-name">Toyota Innova Crysta</h4>
+                        <p class="car-type">SUV | Manual | 7 Seats</p>
+                        <div class="car-price"><span class="price-amount">₹6500</span><span class="price-duration">/ day</span></div>
+                        <a href="book.html?car=Toyota%20Innova%20Crysta" class="btn btn-primary btn-block">Book Now</a>
+                    </div>
+                </div>
+                <div class="car-card" data-car-id="16">
+                    <img src="./images/Jeep-Compass-diesel-automatic-front.avif" alt="Jeep Compass" class="car-image">
+                    <div class="car-details">
+                        <h4 class="car-name">Jeep Compass</h4>
+                        <p class="car-type">SUV | Automatic | 5 Seats</p>
+                        <div class="car-price"><span class="price-amount">₹7000</span><span class="price-duration">/ day</span></div>
+                        <a href="book.html?car=Jeep%20Compass" class="btn btn-primary btn-block">Book Now</a>
+                    </div>
+                </div>
+                <div class="car-card" data-car-id="17">
+                    <img src="./images/skoda slavia.avif" alt="Skoda Slavia" class="car-image">
+                    <div class="car-details">
+                        <h4 class="car-name">Skoda Slavia</h4>
+                        <p class="car-type">Sedan | Automatic | 5 Seats</p>
+                        <div class="car-price"><span class="price-amount">₹7500</span><span class="price-duration">/ day</span></div>
+                        <a href="book.html?car=Skoda%20Slavia" class="btn btn-primary btn-block">Book Now</a>
+                    </div>
+                </div>
+                
+                <div class="car-card" data-car-id="19">
+                    <img src="./images/BMW_G20_(2022)_IMG_7316_(2).jpg" alt="BMW 3 Series" class="car-image">
+                    <div class="car-details">
+                        <h4 class="car-name">BMW 3 Series</h4>
+                        <p class="car-type">Luxury | Automatic | 5 Seats</p>
+                        <div class="car-price"><span class="price-amount">₹9000</span><span class="price-duration">/ day</span></div>
+                        <a href="book.html?car=BMW%203%20Series" class="btn btn-primary btn-block">Book Now</a>
+                    </div>
+                </div>
+                <div class="car-card" data-car-id="20">
+                    <img src="./images/Mercedes-Benz-C-Class-Right-Front-Three-Quater-23975.avif" alt="Mercedes C-Class" class="car-image">
+                    <div class="car-details">
+                        <h4 class="car-name">Mercedes C-Class</h4>
+                        <p class="car-type">Luxury | Automatic | 5 Seats</p>
+                        <div class="car-price"><span class="price-amount">₹9500</span><span class="price-duration">/ day</span></div>
+                        <a href="book.html?car=Mercedes%20C-Class" class="btn btn-primary btn-block">Book Now</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer id="main-footer" class="footer-section">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column"><h5 class="footer-heading">Pratap Rides</h5><p class="footer-about-text">Your trusted partner for car rentals. We provide a wide range of cars to make your journeys comfortable, safe, and memorable.</p></div>
+                <div class="footer-column"><h5 class="footer-heading">Quick Links</h5><ul class="footer-links"><li><a href="about.html">About Us</a></li><li><a href="cars.html">Our Cars</a></li><li><a href="#">Terms of Service</a></li><li><a href="#">Privacy Policy</a></li></ul></div>
+                <div class="footer-column"><h5 class="footer-heading">Contact Us</h5><ul class="footer-contact-info"><li>Email: support@prataprides.com</li><li>Phone: +91 12345 67890</li><li>Address: 123, MG Road, Bhopal, India</li></ul></div>
+                <div class="footer-column"><h5 class="footer-heading">Follow Us</h5><div class="social-media-links"><a href="#" class="social-link" id="facebook-link">Facebook</a><a href="#" class="social-link" id="twitter-link">Twitter</a><a href="#" class="social-link" id="instagram-link">Instagram</a></div></div>
+            </div>
+            <div class="footer-bottom"><p>&copy; 2025 Pratap Rides. All Rights Reserved. | prataprides.com</p></div>
+        </div>
+    </footer>
+
+    <script src="./cars.js"></script>
+    <script src="js/book.js"></script>
+
+</body>
+</html>

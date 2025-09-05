@@ -1,0 +1,164 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Your Ride - Pratap Rides</title>
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="stylesheet" href="./book-styles.css">
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+
+    <header id="main-header" class="header-container">
+        <div class="container">
+            <nav id="navbar" class="navbar">
+                <div class="logo-container">
+                    <a href="index.html" class="logo-link">
+                        <h1 class="logo-text">Pratap Rides</h1>
+                    </a>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="cars.html" class="nav-link">Cars</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="header-actions">
+                    <a href="login.html" class="btn btn-secondary" id="login-btn">Login</a>
+                    <a href="signup.html" class="btn btn-primary" id="signup-btn">Sign Up</a>
+                </div>
+                <div class="hamburger-menu" id="hamburger-menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section class="page-title-section">
+            <div class="container">
+                <h2>Book Your Ride</h2>
+                <p>Complete the form below to confirm your booking.</p>
+            </div>
+        </section>
+
+        <section id="booking-form-section" class="container">
+            <div class="booking-container">
+                <form id="booking-form" class="booking-form">
+                    
+                    <div class="form-group">
+                        <label for="car-name">Car Name</label>
+                        <select id="car-name" name="car_name" required>
+                            <option value="">Select a Car</option>
+                            <option value="Maruti Swift">Maruti Swift</option>
+                            <option value="Hyundai i20">Hyundai i20</option>
+                            <option value="Maruti Baleno">Maruti Baleno</option>
+                            <option value="Honda Amaze">Honda Amaze</option>
+                            <option value="Maruti Dzire">Maruti Dzire</option>
+                            <option value="Honda City">Honda City</option>
+                            <option value="Hyundai Verna">Hyundai Verna</option>
+                            <option value="Mahindra Thar">Mahindra Thar</option>
+                            <option value="Hyundai Creta">Hyundai Creta</option>
+                            <option value="Kia Seltos">Kia Seltos</option>
+                            <option value="Mahindra XUV700">Mahindra XUV700</option>
+                            <option value="Mahindra Scorpio-N">Mahindra Scorpio-N</option>
+                            <option value="Toyota Fortuner">Toyota Fortuner</option>
+                            <option value="Toyota Innova Crysta">Toyota Innova Crysta</option>
+                            <option value="Jeep Compass">Jeep Compass</option>
+                            <option value="Skoda Slavia">Skoda Slavia</option>
+                            <option value="BMW 3 Series">BMW 3 Series</option>
+                            <option value="Mercedes C-Class">Mercedes C-Class</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="full-name">Full Name</label>
+                        <input type="text" id="full-name" name="full_name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+
+                    <div class="form-group-dates">
+                        <div class="form-group">
+                            <label for="pickup-date">Pickup Date</label>
+                            <input type="date" id="pickup-date" name="pickup_date" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="return-date">Return Date</label>
+                            <input type="date" id="return-date" name="return_date" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="payment-method">Payment Method</label>
+                        <select id="payment-method" name="payment_method" required>
+                            <option value="">Select Payment Method</option>
+                            <option value="credit-card">Credit Card</option>
+                            <option value="debit-card">Debit Card</option>
+                            <option value="upi">UPI</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-block">Confirm Booking</button>
+                    <div id="message-area"></div>
+                </form>
+            </div>
+        </section>
+    </main>
+    
+    <footer id="main-footer" class="footer-section">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h5 class="footer-heading">Pratap Rides</h5>
+                    <p class="footer-about-text">Your trusted partner for car rentals. We provide a wide range of cars to make your journeys comfortable, safe, and memorable.</p>
+                </div>
+                <div class="footer-column">
+                    <h5 class="footer-heading">Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="cars.html">Our Cars</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h5 class="footer-heading">Contact Us</h5>
+                    <ul class="footer-contact-info">
+                        <li>Email: support@prataprides.com</li>
+                        <li>Phone: +91 12345 67890</li>
+                        <li>Address: 123, MG Road, Bhopal, India</li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h5 class="footer-heading">Follow Us</h5>
+                    <div class="social-media-links">
+                        <a href="https://www.facebook.com/profile.php?id=61566492550937" class="social-link" id="facebook-link">Facebook</a>
+                        <a href="#" class="social-link" id="twitter-link">Twitter</a>
+                        <a href="#" class="social-link" id="instagram-link">Instagram</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Pratap Rides. All Rights Reserved. | prataprides.com</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./book.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
